@@ -1,0 +1,8 @@
+- Accepts input text file from the user and saves it in the current directory.
+- Refines the text file and separates words in the file based on
+     - Punctuations `. / ' "`
+     - Spaces and prepositions.
+- Keywords from the given file.
+- Saves the refined data in a new txt file in the current directory.
+- Create graphs based on the data obtained from the refined file.
+- Feature to edit the file again and then refresh the screen to display statistics wrt new changes
