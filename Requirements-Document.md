@@ -10,13 +10,13 @@ the given text file:
 - Least occurring Word.
 
 It should also plot a histogram for various words occurring in the file except for the most common words like articles and prepositions etc.
- and plot it on the GUI.
-The Software provides the functionality for dynamically change the file and also a refresh button for refresh button to see the newly
-generated output.
+and plot it on the GUI.
+The Software provides the functionality for dynamically change the file and also a refresh button for refreshing the GUI to see the newly
+generated statistics and graphs. It also extracts all the sentences from the main text file which contains the keywords specifies in the second input file and display all extracted sentences.
 
 ***
 
 ### Input File Specification
-* Main-text-file: A plain ASCII-data file containing sentences .
+* Main-text-file: A plain ASCII-data file containing sentences.
 * Keyword-text-file: A data file containing one Keyword per line.
                      It contains Keywords from the Main-Text-file.
