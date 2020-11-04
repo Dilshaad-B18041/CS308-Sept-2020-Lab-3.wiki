@@ -1,7 +1,6 @@
-## Requirements Specification
+## Requirement Document
+This document gives the all information about the project.
 
-- Python3
-- tkinter
-- nltk
-- Pandas
-- Matplotlib
+### Requirements Specification
+
+
