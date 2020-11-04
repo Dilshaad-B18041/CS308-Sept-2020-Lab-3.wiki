@@ -1,5 +1,5 @@
 ### Requirements Specification
-The Software provides an interface to navigate into the file system and choose the text file and load it into project directory.
+The Software provides an interface to navigate into the file system and choose the text file and load it into the project directory.
 
 There will be a GUI to accept two Text files from the local disk. The Software should find the given statistics from
 the given text file:
@@ -9,7 +9,8 @@ the given text file:
 - Most occurring Word.
 - Least occurring Word.
 
-It should also plot a histogram for the words of the file and plot it on the GUI.
+It should also plot a histogram for various words occurring in the file except for the most common words like articles and prepositions etc.
+ and plot it on the GUI.
 The Software provides the functionality for dynamically change the file and also a refresh button for refresh button to see the newly
 generated output.
 
