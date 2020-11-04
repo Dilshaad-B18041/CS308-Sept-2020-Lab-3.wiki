@@ -1,6 +1,21 @@
-## Requirement Document
-This document gives the all information about the project.
-
 ### Requirements Specification
+The Software provides an interface to navigate into the file system and choose the text file and load it into project directory.
 
+There will be a GUI to accept two Text files from the local disk. The Software should find the given statistics from
+the given text file:
 
+- Number of Words.
+- Number of Sentences.
+- Most occurring Word.
+- Least occurring Word.
+
+It should also plot a histogram for the words of the file and plot it on the GUI.
+The Software provides the functionality for dynamically change the file and also a refresh button for refresh button to see the newly
+generated output.
+
+***
+
+### Input File Specification
+* Main-text-file: A plain ASCII-data file containing sentences .
+* Keyword-text-file: A data file containing one Keyword per line.
+                     It contains Keywords from the Main-Text-file.
